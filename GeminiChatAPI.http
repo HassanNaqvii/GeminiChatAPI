@@ -1,0 +1,6 @@
+@GeminiChatAPI_HostAddress = http://localhost:5208
+
+GET {{GeminiChatAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
